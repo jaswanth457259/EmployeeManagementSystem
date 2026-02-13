@@ -1,83 +1,117 @@
-# Employee Management System
+Employee Management System
+Project Overview
 
-## Project Overview
-This **Employee Management System** is a web application developed using **Spring MVC**, **Thymeleaf**, and **MySQL**. It allows administrators to manage employee data, such as adding, updating, deleting, and viewing employee information through a web interface. The system does not use JSON for data transfer, but instead interacts with the backend using traditional web forms.
+The Employee Management System is a web-based application developed using Spring Boot, Spring MVC, Thymeleaf, Hibernate (JPA), and MySQL. It enables administrators to efficiently manage employee records by performing CRUD operations through a structured web interface. The application follows the traditional MVC pattern and uses form-based data submission instead of JSON APIs.
 
-## Features
+Features
+1. Employee CRUD Operations
 
-### 1. **Employee CRUD Operations**
 The system allows administrators to:
-- **Add new employees**
-- **View a list of all employees**
-- **Update employee details**
-- **Delete employees**
 
-### 2. **Web Interface (Thymeleaf)**
-The system has a **user-friendly web interface** built with **Thymeleaf** that provides the following views:
-- **Employee List**: Displays a list of all employees in the system.
-- **Employee Form**: A form to add or update employee information.
-- **Employee Details**: View individual employee information.
+Add new employees
 
-### 3. **Database Integration**
-The application uses **MySQL** as the database to store employee data. The database is connected using **JPA** and **Hibernate** for persistence management.
+View all employees
 
----
+Update existing employee details
 
-## Technologies Used
-- **Spring MVC**: Framework for building the web application and handling HTTP requests.
-- **Thymeleaf**: A templating engine used for rendering HTML views.
-- **Spring Boot**: Used to set up and run the application.
-- **Spring Data JPA**: For database interaction with **MySQL**.
-- **MySQL**: Relational database to store employee data.
+Delete employee records
 
----
+2. Web Interface (Thymeleaf)
 
-## Getting Started
+The application provides a clean and user-friendly interface built with Thymeleaf, including:
 
-### Prerequisites
-Make sure you have the following installed:
-- **JDK 17+**
-- **Maven** (or any build tool you prefer)
-- **MySQL Database**
+Employee List Page – Displays all employees in a structured table format.
 
-### Setting up the Database
-1. Create a **MySQL** database named `employee_management`.
-2. Update the `application.properties` file with your database credentials:
-    ```properties
-    spring.datasource.url=jdbc:mysql://localhost:3306/employee_management
-    spring.datasource.username=root
-    spring.datasource.password=your_password
-    spring.jpa.hibernate.ddl-auto=update
-    spring.datasource.driver-class-name=com.mysql.cj.jdbc.Driver
-    ```
+Employee Form Page – Used to create or edit employee information.
 
-### Running the Application
-1. Clone the repository:
-    ```bash
-    git clone https://github.com/your-username/EmployeeManagementSystem.git
-    ```
-2. Navigate to the project directory:
-    ```bash
-    cd EmployeeManagementSystem
-    ```
-3. Build and run the application using **Maven**:
-    ```bash
-    mvn spring-boot:run
-    ```
+Employee Details View – Displays detailed information for a selected employee.
 
-4. Access the application in your browser:
-    - **Web Interface**: [http://localhost:8080/employees/list](http://localhost:8080/employees/list)
+3. Database Integration
 
----
+The system uses MySQL to store employee data. Database operations are handled using Spring Data JPA with Hibernate as the ORM framework to manage persistence and entity mapping.
 
-## Contributing
-1. Fork the repository.
-2. Create a new branch (`git checkout -b feature-name`).
-3. Commit your changes (`git commit -am 'Add feature'`).
-4. Push to the branch (`git push origin feature-name`).
-5. Create a pull request.
+Technologies Used
 
----
+Spring Boot – Application setup and configuration
 
-## License
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
+Spring MVC – Handles HTTP requests and MVC architecture
+
+Thymeleaf – Server-side HTML templating engine
+
+Spring Data JPA (Hibernate) – Database interaction and ORM
+
+MySQL – Relational database management system
+
+Maven – Build and dependency management tool
+
+Getting Started
+Prerequisites
+
+Ensure the following are installed:
+
+JDK 17 or later
+
+Maven
+
+MySQL Server
+
+Database Setup
+
+Create a MySQL database named:
+
+employee_management
+
+
+Update the application.properties file with your database credentials:
+
+spring.datasource.url=jdbc:mysql://localhost:3306/employee_management
+spring.datasource.username=root
+spring.datasource.password=your_password
+spring.jpa.hibernate.ddl-auto=update
+spring.datasource.driver-class-name=com.mysql.cj.jdbc.Driver
+
+Running the Application
+
+Clone the repository:
+
+git clone https://github.com/your-username/EmployeeManagementSystem.git
+
+
+Navigate to the project directory:
+
+cd EmployeeManagementSystem
+
+
+Run the application using Maven:
+
+mvn spring-boot:run
+
+
+Open your browser and access:
+
+http://localhost:8080/employees/list
+
+Contributing
+
+Fork the repository.
+
+Create a feature branch:
+
+git checkout -b feature-name
+
+
+Commit your changes:
+
+git commit -m "Add new feature"
+
+
+Push to your branch:
+
+git push origin feature-name
+
+
+Submit a pull request.
+
+License
+
+This project is licensed under the MIT License. See the LICENSE file for more details.
